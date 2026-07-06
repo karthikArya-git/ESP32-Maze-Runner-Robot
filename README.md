@@ -37,6 +37,7 @@ ESP32-Maze-Runner-Robot/
 └── README.md
 ```
 
+## Future Improvements
 - Line Following Mode
 - Bluetooth Control
 - Mobile App Control
