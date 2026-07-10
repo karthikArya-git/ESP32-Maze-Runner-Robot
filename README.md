@@ -44,6 +44,16 @@ ESP32-Maze-Runner-Robot/
 - Maze Solving Algorithm
 - Camera-based Navigation
   ## Demo Video
+## Robot Image
+
+![ESP32 Maze Runner](mazeRrunner.jpeg)
+## Robot Image
+
+![ESP32 Maze Runner](mazerunner.jpeg)
+
+## Robot Image
+
+![ESP32 Maze Runner](Mazerunner2.jpeg)
 
 [Download or Watch the Demo](MazeRunner2.Mp4)
 ## Demo Video
