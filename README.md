@@ -43,6 +43,12 @@ ESP32-Maze-Runner-Robot/
 - Mobile App Control
 - Maze Solving Algorithm
 - Camera-based Navigation
+  ## Demo Video
+
+[Download or Watch the Demo](MazeRunner2.Mp4)
+## Demo Video
+
+[Download or Watch the Demo](MazeRunner1.Mp4)
 
 ## Author
 Karthik S M
